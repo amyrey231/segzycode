@@ -13,18 +13,18 @@
   <meta name="keywords" content="SegzyCode, Johnson Oluwasegun, SegzyCode, Full Stack Developer, Web3 Developer, Blockchain Developer, Solidity, React, Next.js, Node.js, MERN Stack, DApp"/>
   <meta name="author" content="Johnson (SegzyCode)">
   
-  <link rel="icon" href="SegzyCode Logo.png" type="image/png">
+  <link rel="icon" href="SegzyCode-Logo.png" type="image/png">
 
-  <meta property="og:title" content="SegzyCode | Top-Tier Full Stack & Blockchain Developer" />
+  <meta property="og:title" content="SegzyCode | Full Stack Web & Blockchain Developer" />
   <meta property="og:description" content="Specializing in Web3, DApps, and scalable Web platforms." />
-  <meta property="og:image" content="Segzycode Logo.png" />
+  <meta property="og:image" content="https://segzycode.vercel.app/SegzyCode-Logo.png" />
   <meta property="og:url" content="https://segzycode.vercel.app/" />
   <meta property="og:type" content="website" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SegzyCode | Top-Tier Full Stack & Blockchain Developer" />
+  <meta name="twitter:title" content="SegzyCode | Full Stack Web & Blockchain Developer" />
   <meta name="twitter:description" content="Specializing in Web3, DApps, and scalable Web platforms." />
-  <meta name="twitter:image" content="Segzycode Logo.png" />
+  <meta name="twitter:image" content="https://segzycode.vercel.app/SegzyCode-Logo.png" />
   <meta name="twitter:site" content="@Segzy_Code" /> 
 
   <script type="application/ld+json">
@@ -41,7 +41,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
   
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
@@ -190,11 +190,11 @@
     </div>
 
     <!-- Center Logo -->
-    <img src="SegzyCode Logo.png" alt="SegzyCode Logo"
+    <img src="SegzyCode-Logo.png" alt="SegzyCode Logo"
          class="w-16 h-16 sm:w-20 sm:h-20 rounded-full z-10 shadow-lg shadow-[#cfe3ff55] object-cover">
   </div>
 
-  <h1 id="loading-text" class="text-[#cfe3ff] text-xl sm:text-2xl font-semibold text-center tracking-wider typing-cursor animate-fadeIn"></h1>
+  <p id="loading-text" class="text-[#cfe3ff] text-xl sm:text-2xl font-semibold text-center tracking-wider typing-cursor animate-fadeIn"></p>
 </div>
 
 <style>
@@ -264,7 +264,7 @@
   #splash {
     padding: 0 1rem;
   }
-  #splash h1 {
+  #splash #loading-text {
     font-size: 1.1rem;
     margin-top: 0.75rem;
   }
@@ -316,14 +316,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   <!-- Navbar with Logo Circle -->
-<nav class="flex justify-between items-center px-6 md:px-16 py-5 bg-[#0f1112]">
+<nav class="flex flex-wrap justify-between items-center gap-y-3 px-6 md:px-16 py-5 bg-[#0f1112]">
   <!-- Logo + Name -->
   <div class="flex items-center space-x-3">
     <div class="w-10 h-10 bg-[#1f2123] rounded-full flex items-center justify-center">
       <!-- Optional: You can put an icon or initials here -->
       <span class="text-[#cfe3ff] font-bold">SC</span>
     </div>
-    <h1 class="text-xl font-bold text-[#cfe3ff]">SegzyCode</h1>
+    <span class="text-xl font-bold text-[#cfe3ff]">SegzyCode</span>
   </div>
 
   <!-- Menu Links -->
@@ -334,19 +334,23 @@ document.addEventListener('DOMContentLoaded', () => {
     <li><a href="#contact" class="hover:text-[#cfe3ff] transition-colors">Contact</a></li>
   </ul>
 
- <a href="Johnson_Oluwasegun_Resume.pdf" target="_blank" rel="noopener noreferrer">
-  <button class="border border-[#cfe3ff] text-sm px-5 py-2 rounded-lg hover:bg-[#cfe3ff] hover:text-[#0f1112] transition">
+  <a href="Johnson_Oluwasegun_Resume.pdf" target="_blank" rel="noopener noreferrer"
+     class="border border-[#cfe3ff] text-sm px-5 py-2 rounded-lg hover:bg-[#cfe3ff] hover:text-[#0f1112] transition">
     Resume
-  </button>
-</a>
+  </a>
+
+  <!-- Mobile menu (shows on phones only) -->
+  <ul class="flex md:hidden w-full justify-center space-x-6 text-sm text-gray-400 border-t border-[#1f2123] pt-3">
+    <li><a href="#projects" class="hover:text-[#cfe3ff] transition-colors">Projects</a></li>
+    <li><a href="#about" class="hover:text-[#cfe3ff] transition-colors">About</a></li>
+    <li><a href="#techstack" class="hover:text-[#cfe3ff] transition-colors">Skills</a></li>
+    <li><a href="#contact" class="hover:text-[#cfe3ff] transition-colors">Contact</a></li>
+  </ul>
 </nav>
 
 
   <!-- Hero Section -->
-<section class="flex flex-col md:flex-row items-center justify-between px-6 md:px-16 py-10 md:py-20"
-         data-aos="fade-up" 
-         data-aos-duration="1200" 
-         data-aos-easing="ease-out">
+<section id="home" class="flex flex-col md:flex-row items-center justify-between px-6 md:px-16 py-10 md:py-20">
   
   <!-- Left Text -->
   <div class="max-w-2xl hero-text md:text-left text-left">
@@ -355,10 +359,10 @@ document.addEventListener('DOMContentLoaded', () => {
         data-aos-delay="200">
       <span class="inline-nowrap">
         Turning<span class="no-gap rotate-container align-middle">
-          <span>Code</span>
           <span>Ideas</span>
-          <span>Design</span>
-          <span>Solutions</span>
+          <span>Designs</span>
+          <span>Concepts</span>
+          <span>Code</span>
         </span>
       </span>
       <span class="subline">into products that drive success</span>
@@ -367,29 +371,32 @@ document.addEventListener('DOMContentLoaded', () => {
     <p class="hero-para text-gray-400 mt-6 text-base md:text-lg" 
        data-aos="fade-up" 
        data-aos-delay="400">
-      Hi, I’m Johnson, a developer passionate about designing and building digital experiences that make a difference
+      Hi, I’m Johnson, a Full Stack &amp; Blockchain Developer building scalable web applications, 
+      secure smart contracts, and decentralized solutions that are fast, reliable, and easy to use.
     </p>
+
     <div class="hero-btn flex flex-wrap items-center gap-4 mt-8" data-aos="fade-up" data-aos-delay="600">
-  <!-- Primary CTA: Hire Me -->
-  <a href="#contact" 
-     class="bg-[#cfe3ff] text-black font-semibold px-6 py-3 rounded-lg hover:bg-[#b4d4ff] transition inline-block">
-     HIRE ME
-  </a>
+      <!-- Primary CTA -->
+      <a href="#contact" 
+         class="bg-[#cfe3ff] text-black font-semibold px-6 py-3 rounded-lg hover:bg-[#b4d4ff] transition inline-block">
+         HIRE ME
+      </a>
 
-  <!-- Secondary CTA: View My Work -->
-  <a href="#projects" 
-     class="border border-[#cfe3ff] text-[#cfe3ff] font-semibold px-6 py-3 rounded-lg hover:bg-[#cfe3ff] hover:text-black transition inline-block">
-     VIEW MY WORK
-  </a>
-</div>
-
+      <!-- Secondary CTA -->
+      <a href="#projects" 
+         class="border border-[#cfe3ff] text-[#cfe3ff] font-semibold px-6 py-3 rounded-lg hover:bg-[#cfe3ff] hover:text-black transition inline-block">
+         VIEW MY WORK
+      </a>
+    </div>
   </div>
 
   <!-- Right Image -->
   <div class="mt-10 md:mt-0" data-aos="fade-up" data-aos-delay="800">
     <img src="Johnson Pic (2).png" 
-         alt="profile" 
-         class="w-64 sm:w-72 md:w-96 rounded-xl grayscale mx-auto md:mx-0" />
+         alt="Johnson Oluwasegun, Full Stack and Blockchain Developer"
+         width="384" height="480"
+         fetchpriority="high"
+         class="w-64 sm:w-72 md:w-96 h-auto rounded-xl grayscale mx-auto md:mx-0" />
   </div>
 </section>
 
@@ -412,6 +419,8 @@ document.addEventListener('DOMContentLoaded', () => {
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" alt="Solidity" class="tech-icon custom-dark-icon solidity" />
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/web3js/web3js-original.svg" alt="Web3.js" class="tech-icon web3" />
     <img src="https://www.rust-lang.org/logos/rust-logo-512x512.png" alt="Rust" class="tech-icon rust" />
+    <img src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-icon.svg" alt="TypeScript" class="tech-icon typescript" />
+
 
     <!-- Duplicate for seamless scroll -->
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" class="tech-icon react" />
@@ -427,6 +436,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" alt="Solidity" class="tech-icon custom-dark-icon solidity" />
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/web3js/web3js-original.svg" alt="Web3.js" class="tech-icon web3" />
     <img src="https://www.rust-lang.org/logos/rust-logo-512x512.png" alt="Rust" class="tech-icon rust" />
+    <img src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-icon.svg" alt="TypeScript" class="tech-icon typescript" />
   </div>
 </section>
 
@@ -474,7 +484,7 @@ document.addEventListener('DOMContentLoaded', () => {
   .solidity:hover  { filter: drop-shadow(0 0 12px #b2b2b2); }
   .web3:hover      { filter: drop-shadow(0 0 12px #f16822); }
   .rust:hover      { filter: drop-shadow(0 0 12px #dea584); }
-
+  .typescript:hover { filter: drop-shadow(0 0 12px #3178c6); }
   /* Pause on hover */
   section:hover .scroller {
     animation-play-state: paused;
@@ -515,12 +525,27 @@ document.addEventListener('DOMContentLoaded', () => {
         About <span class="text-[#cfe3ff]">Me</span>
       </h2>
 
-      <p class="text-gray-400 text-lg md:text-xl leading-relaxed mb-8 text-left" data-aos="fade-up" data-aos-delay="400">
-        I'm <span class="text-[#cfe3ff] font-semibold">Johnson (SegzyCode)</span>, a passionate <span class="text-[#cfe3ff] font-semibold">full stack web and blockchain developer</span> 
-        who loves turning ideas into seamless digital experiences. With a strong focus on clean design, performance, and usability, I build everything from responsive web interfaces to decentralized applications. 
-        <br><br>
-        My work blends creativity and technical precision whether it’s crafting smooth user web interfaces, writing efficient smart contracts, or connecting systems that scale. I’m always exploring new technologies and pushing boundaries to deliver products that truly make an impact.
-      </p>
+      <div class="text-gray-400 text-lg md:text-xl leading-relaxed mb-8 text-left space-y-6" data-aos="fade-up" data-aos-delay="400">
+        <p>
+          Hi, I'm <span class="text-[#cfe3ff] font-semibold">Johnson (SegzyCode)</span>, a passionate
+          <span class="text-[#cfe3ff] font-semibold">Full Stack Web &amp; Blockchain Developer</span>
+          dedicated to transforming innovative ideas into powerful, scalable, and user-friendly digital experiences.
+        </p>
+        <p>
+          I specialize in building modern web applications, responsive interfaces, and decentralized solutions
+          that combine creativity, functionality, and technical excellence. From designing seamless frontend
+          experiences to developing robust backend systems and smart contracts, I enjoy bringing complex ideas
+          to life through technology.
+        </p>
+        <p>
+          My approach revolves around clean code, intuitive design, performance, security, and continuous
+          innovation. I believe great technology should not only solve problems but also create meaningful experiences.
+        </p>
+        <p>
+          I'm constantly exploring emerging technologies, sharpening my skills, and taking on exciting challenges
+          that push the boundaries of what's possible.
+        </p>
+      </div>
 
       <a href="Johnson_Oluwasegun_Resume.pdf" download
          class="inline-block px-8 py-4 bg-[#cfe3ff] text-black font-semibold text-lg rounded-lg shadow-lg hover:bg-[#b4d4ff] hover:shadow-[0_0_20px_#cfe3ff] transition duration-300"
@@ -541,22 +566,22 @@ document.addEventListener('DOMContentLoaded', () => {
       
       <!-- Stat Card -->
       <div class="bg-[#141618] border border-[#1f2123] hover:border-[#cfe3ff] transition-all duration-300 rounded-2xl shadow-md p-6 text-center hover:shadow-[0_0_15px_#cfe3ff20]">
-        <span class="text-4xl md:text-5xl font-bold text-[#cfe3ff] counter" data-target="5">0</span>
+        <span class="text-4xl md:text-5xl font-bold text-[#cfe3ff] counter" data-target="5" data-suffix="+">0</span>
         <p class="text-gray-400 text-sm md:text-base mt-2">Years of Experience</p>
       </div>
 
       <div class="bg-[#141618] border border-[#1f2123] hover:border-[#cfe3ff] transition-all duration-300 rounded-2xl shadow-md p-6 text-center hover:shadow-[0_0_15px_#cfe3ff20]">
-        <span class="text-4xl md:text-5xl font-bold text-[#cfe3ff] counter" data-target="20">0</span>
+        <span class="text-4xl md:text-5xl font-bold text-[#cfe3ff] counter" data-target="20" data-suffix="+">0</span>
         <p class="text-gray-400 text-sm md:text-base mt-2">Completed Projects</p>
       </div>
 
       <div class="bg-[#141618] border border-[#1f2123] hover:border-[#cfe3ff] transition-all duration-300 rounded-2xl shadow-md p-6 text-center hover:shadow-[0_0_15px_#cfe3ff20]">
-        <span class="text-4xl md:text-5xl font-bold text-[#cfe3ff] counter" data-target="30">0</span>
+        <span class="text-4xl md:text-5xl font-bold text-[#cfe3ff] counter" data-target="30" data-suffix="+">0</span>
         <p class="text-gray-400 text-sm md:text-base mt-2">Happy Clients</p>
       </div>
 
       <div class="bg-[#141618] border border-[#1f2123] hover:border-[#cfe3ff] transition-all duration-300 rounded-2xl shadow-md p-6 text-center hover:shadow-[0_0_15px_#cfe3ff20]">
-        <span class="text-4xl md:text-5xl font-bold text-[#cfe3ff] counter" data-target="99">0</span>
+        <span class="text-4xl md:text-5xl font-bold text-[#cfe3ff] counter" data-target="99" data-suffix="%">0</span>
         <p class="text-gray-400 text-sm md:text-base mt-2">Task Completion Rate</p>
       </div>
     </div>
@@ -566,35 +591,37 @@ document.addEventListener('DOMContentLoaded', () => {
 <script>
   // Counter animation
   const counters = document.querySelectorAll('.counter');
-  const speed = 200; // lower = faster
+  const duration = 1200; // total time in ms (lower = faster)
 
-  const animateCounters = (entries, observer) => {
+  const animateCounters = (entries) => {
     entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const counter = entry.target;
-        const target = +counter.getAttribute('data-target');
-        const updateCount = () => {
-          const count = +counter.innerText;
-          const increment = target / speed;
+      const counter = entry.target;
 
-          if (count < target) {
-            counter.innerText = Math.ceil(count + increment);
-            setTimeout(updateCount, 20);
-          } else {
-            counter.innerText = target + (target === 100 ? '%' : '+');
+      if (entry.isIntersecting) {
+        const target = +counter.dataset.target;
+        const suffix = counter.dataset.suffix || '';
+        const start = performance.now();
+
+        cancelAnimationFrame(counter._raf); // stop any running animation
+
+        const update = (now) => {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3); // fast start, smooth finish
+          counter.innerText = Math.round(target * eased) + (progress === 1 ? suffix : '');
+
+          if (progress < 1) {
+            counter._raf = requestAnimationFrame(update);
           }
         };
-        updateCount();
+        counter._raf = requestAnimationFrame(update);
       } else {
-        entry.target.innerText = '0';
+        cancelAnimationFrame(counter._raf);
+        counter.innerText = '0';
       }
     });
   };
 
-  const observer = new IntersectionObserver(animateCounters, {
-    threshold: 0.4
-  });
-
+  const observer = new IntersectionObserver(animateCounters, { threshold: 0.4 });
   counters.forEach(counter => observer.observe(counter));
 </script>
 
@@ -607,11 +634,11 @@ document.addEventListener('DOMContentLoaded', () => {
         Results-Driven <span class="text-[#cfe3ff]">Expertise</span>
       </h2>
       <p class="text-gray-400 max-w-4xl mx-auto text-xl" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
-        I bridge cutting-edge Web3 innovation with scalable, secure backend architecture and award-winning user experience.
+        I bridge cutting-edge Web3 innovation with scalable, secure backend architecture and polished user experience.
       </p>
     </div>
 
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div class="grid md:grid-cols-2 gap-8">
       
       <div class="service-card group relative bg-[#141618] border-l-4 border-[#cfe3ff] p-8 rounded-2xl overflow-hidden shadow-2xl hover:shadow-[0_0_35px_#cfe3ff50] transition-all duration-500"
         data-aos="fade-right" data-aos-delay="100"
@@ -624,7 +651,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3-1.343 3-3S13.657 2 12 2 9 3.343 9 5s1.343 3 3 3zM12 14v7m-4-4h8" />
             </svg>
           </div>
-          <h3 class="text-2xl font-bold text-[#cfe3ff] mb-2 text-center">Full Stack Web & UX</h3>
+          <h3 class="text-2xl font-bold text-[#cfe3ff] mb-2 text-center">Full Stack Web Application</h3>
           <p class="text-gray-400 text-center leading-relaxed text-sm">
             I architect complex, scalable web platforms (React, Next.js, Node.js, MongoDB) with a focus on polished, accessible, and high-conversion user experiences (UX/UI).
           </p>
@@ -666,12 +693,29 @@ document.addEventListener('DOMContentLoaded', () => {
           </p>
         </div>
       </div>
+
+      <div class="service-card group relative bg-[#141618] border-l-4 border-[#cfe3ff] p-8 rounded-2xl overflow-hidden shadow-2xl hover:shadow-[0_0_35px_#cfe3ff50] transition-all duration-500"
+        data-aos="fade-up" data-aos-delay="550"
+        data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+        
+        <div class="absolute -top-8 -right-8 w-24 h-24 border-2 border-[#cfe3ff] rounded-full opacity-20 group-hover:opacity-50 transition-all duration-500"></div>
+        <div class="flex flex-col items-center">
+          <div class="service-icon-container bg-[#0f1112] border-2 border-[#cfe3ff] p-5 rounded-xl mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-[#cfe3ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456Z" />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-[#cfe3ff] mb-2 text-center">AI-Powered Tools &amp; Integration</h3>
+          <p class="text-gray-400 text-center leading-relaxed text-sm">
+            I build AI features into web and blockchain products, from LLM integrations (such as Groq) to smart contract security analysis and automated report generation, turning AI into tools people can actually use.
+          </p>
+        </div>
+      </div>
       
     
       </div>
 
     </div>
-  </div>
 </section>
 
 
@@ -746,7 +790,7 @@ From frontend design to blockchain integration, I handle projects with precision
       <!-- ReactJS -->
       <div class="group relative w-36 h-36 bg-[#1a1d21]/80 border border-[#2c3237] rounded-2xl flex flex-col items-center justify-center transition-all hover:shadow-[0_0_25px_#6C63FF50] hover:-translate-y-2 duration-300 animate-float">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" class="w-14 h-14 mb-2 group-hover:scale-110 transition-transform duration-300">
-        <p class="text-[#cfe3ff] font-medium">React.js</p>
+        <p class="text-[#cfe3ff] font-medium">React</p>
       </div>
 
       <!-- Node.js -->
@@ -795,6 +839,24 @@ From frontend design to blockchain integration, I handle projects with precision
       <div class="group relative w-36 h-36 bg-[#1a1d21]/80 border border-[#2c3237] rounded-2xl flex flex-col items-center justify-center transition-all hover:shadow-[0_0_25px_#6C63FF50] hover:-translate-y-2 duration-300 animate-float delay-[1600ms]">
         <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" class="w-14 h-14 mb-2 group-hover:scale-110 transition-transform duration-300">
         <p class="text-[#cfe3ff] font-medium">Tailwind CSS</p>
+      </div>
+      
+      <!-- Javascript -->
+      <div class="group relative w-36 h-36 bg-[#1a1d21]/80 border border-[#2c3237] rounded-2xl flex flex-col items-center justify-center transition-all hover:shadow-[0_0_25px_#6C63FF50] hover:-translate-y-2 duration-300 animate-float delay-[1600ms]">
+        <img src="https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg" alt="Javascript" class="w-14 h-14 mb-2 group-hover:scale-110 transition-transform duration-300">
+        <p class="text-[#cfe3ff] font-medium">Javascript</p>
+      </div>
+
+      <!-- TypeScript -->
+      <div class="group relative w-36 h-36 bg-[#1a1d21]/80 border border-[#2c3237] rounded-2xl flex flex-col items-center justify-center transition-all hover:shadow-[0_0_25px_#6C63FF50] hover:-translate-y-2 duration-300 animate-float delay-[1600ms]">
+        <img src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-icon.svg" alt="TypeScript" class="w-14 h-14 mb-2 group-hover:scale-110 transition-transform duration-300">
+        <p class="text-[#cfe3ff] font-medium">TypeScript</p>
+      </div>
+
+      <!-- CSS -->
+      <div class="group relative w-36 h-36 bg-[#1a1d21]/80 border border-[#2c3237] rounded-2xl flex flex-col items-center justify-center transition-all hover:shadow-[0_0_25px_#6C63FF50] hover:-translate-y-2 duration-300 animate-float delay-[1600ms]">
+        <img src="https://www.vectorlogo.zone/logos/w3_css/w3_css-icon~old.svg" alt="CSS" class="w-14 h-14 mb-2 group-hover:scale-110 transition-transform duration-300">
+        <p class="text-[#cfe3ff] font-medium">CSS</p>
       </div>
 
     </div>
@@ -911,15 +973,13 @@ From frontend design to blockchain integration, I handle projects with precision
           </span>
 
           <!-- Thumbnail -->
-          <img 
-            src="https://miro.medium.com/v2/resize:fit:1200/1*TKXSmO_vghw2G5aDRcf2Ww.png" 
-            alt="Full Stack Certificate" 
-            class="w-full h-48 object-cover rounded-xl border border-[#2c3237] mb-5 shadow-md"
-          />
+          <div class="w-full h-48 rounded-xl border border-[#2c3237] mb-5 shadow-md bg-[#0f1112] flex items-center justify-center">
+            <i class="fas fa-award text-6xl text-[#cfe3ff]" aria-hidden="true"></i>
+          </div>
 
           <!-- Content -->
           <h3 class="text-2xl font-bold text-[#cfe3ff] mb-1">Certified Full Stack Developer</h3>
-          <p class="text-gray-400 text-sm mb-3">Issued March 2023</p>
+          <p class="text-gray-400 text-sm mb-3">Issued April 2023</p>
 
           <p class="text-gray-300 leading-relaxed mb-5">
             Completed an intensive full stack development curriculum covering frontend frameworks, backend architecture, and real-world applications.
@@ -944,15 +1004,13 @@ From frontend design to blockchain integration, I handle projects with precision
           </span>
 
           <!-- Thumbnail -->
-          <img 
-            src="https://ictcertifications.org/wp-content/uploads/2024/07/blockchain01.png" 
-            alt="Blockchain Certificate" 
-            class="w-full h-48 object-cover rounded-xl border border-[#2c3237] mb-5 shadow-md"
-          />
+          <div class="w-full h-48 rounded-xl border border-[#2c3237] mb-5 shadow-md bg-[#0f1112] flex items-center justify-center">
+            <i class="fas fa-award text-6xl text-[#cfe3ff]" aria-hidden="true"></i>
+          </div>
 
           <!-- Content -->
           <h3 class="text-2xl font-bold text-[#cfe3ff] mb-1">Certified Blockchain Developer™</h3>
-          <p class="text-gray-400 text-sm mb-3">Issued November 2024</p>
+          <p class="text-gray-400 text-sm mb-3">Issued October 2025</p>
 
           <p class="text-gray-300 leading-relaxed mb-5">
             Gained expertise in blockchain architecture, smart contracts, token standards, DApps, and Web3 integrations across multiple networks.
@@ -1040,7 +1098,7 @@ From frontend design to blockchain integration, I handle projects with precision
     </h2>
 
     <p class="text-gray-400 max-w-2xl mx-auto mb-16">
-      Genuine reviews from people I’ve worked with — reflecting my work ethic, reliability, and commitment to creating high-quality digital products.
+      Genuine reviews from people I’ve worked with reflecting my work ethic, reliability, and commitment to creating high-quality digital products.
     </p>
 
     <!-- Testimonials Grid -->
@@ -1063,9 +1121,7 @@ From frontend design to blockchain integration, I handle projects with precision
        target="_blank" 
        class="text-sm text-[#cfe3ff] hover:underline flex items-center gap-2 justify-center mt-1">
 
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTcQq18UDN19h6_SlV0BA1TaurtfzjPt4kKQ&s" 
-           class="w-4 h-4 opacity-90 invert" 
-           alt="X logo">
+      <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
 
       @JassinWeb3
     </a>
@@ -1094,7 +1150,7 @@ From frontend design to blockchain integration, I handle projects with precision
           <p class="text-gray-400 text-sm mb-1">Founder, WebFX</p>
 
           <a href="https://t.me/ethanreyfx" target="_blank" class="text-sm text-[#cfe3ff] hover:underline flex items-center gap-1 justify-center">
-            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" class="w-4 h-4" alt="Telegram">
+            <i class="fab fa-telegram-plane" aria-hidden="true"></i>
             @EthanReyfx
           </a>
 
@@ -1112,9 +1168,7 @@ From frontend design to blockchain integration, I handle projects with precision
       <div class="relative bg-[#1a1d21]/70 backdrop-blur-md border border-[#2c3237] rounded-3xl p-8 shadow-lg hover:shadow-[0_0_20px_#6C63FF30] transition">
         <div class="flex flex-col items-center text-center">
           
-          <img src="https://static.vecteezy.com/system/resources/thumbnails/002/002/403/small_2x/man-with-beard-avatar-character-isolated-icon-free-vector.jpg"
-               class="w-20 h-20 rounded-full border-2 border-[#cfe3ff] shadow-md mb-4"
-               alt="Joao Avatar">
+          <div class="w-20 h-20 flex items-center justify-center bg-[#cfe3ff] text-black text-3xl font-bold rounded-full shadow-md mb-4">J</div>
 
           <h4 class="text-[#cfe3ff] font-semibold text-lg">Joao Gabrial</h4>
           <p class="text-gray-400 text-sm mb-4">Startup Founder</p>
@@ -1139,8 +1193,6 @@ From frontend design to blockchain integration, I handle projects with precision
 
 
 
-<!-- Include AOS CSS in <head> -->
-<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
 
 <!-- My Projects Section -->
 <section id="projects" class="py-28 bg-[#0f1112] text-gray-200 px-6 md:px-20 transition-all duration-500">
@@ -1258,7 +1310,7 @@ From frontend design to blockchain integration, I handle projects with precision
             <div class="flex flex-col items-center">
               <i class="fas fa-file-contract text-[#cfe3ff] mb-1"></i>
               <span class="text-gray-400">Contracts</span>
-              <span class="text-[#cfe3ff]">Advanced Solidity</span>
+              <span class="text-[#cfe3ff]">Advanced Sway</span>
             </div>
             <div class="flex flex-col items-center">
               <i class="fas fa-rocket text-[#cfe3ff] mb-1"></i>
@@ -1269,13 +1321,13 @@ From frontend design to blockchain integration, I handle projects with precision
           
           <p class="text-gray-400 mb-4 text-sm leading-relaxed">
             <strong class="text-[#cfe3ff]">Challenge:</strong> Develop a trustless DeFi lending platform with secure collateral liquidation mechanics.<br>
-            <strong class="text-[#cfe3ff]">Solution:</strong> Authored advanced Solidity smart contracts integrated with the Fuel Network testnet, enabling users to safely lock collateral and mint stable assets via a React DApp.
+            <strong class="text-[#cfe3ff]">Solution:</strong> Authored advanced Sway smart contracts integrated with the Fuel Network testnet, enabling users to safely lock collateral and mint stable assets via a React DApp.
           </p>
 
           <div class="flex flex-wrap gap-2 mb-6">
             <span class="bg-[#1f2123] text-[#cfe3ff] px-3 py-1 rounded-full text-xs font-medium border border-[#2c3237]">ReactJS</span>
             <span class="bg-[#1f2123] text-[#cfe3ff] px-3 py-1 rounded-full text-xs font-medium border border-[#2c3237]">Web3.js</span>
-            <span class="bg-[#1f2123] text-[#cfe3ff] px-3 py-1 rounded-full text-xs font-medium border border-[#2c3237]">Solidity</span>
+            <span class="bg-[#1f2123] text-[#cfe3ff] px-3 py-1 rounded-full text-xs font-medium border border-[#2c3237]">Sway</span>
           </div>
 
           <div class="flex flex-wrap gap-3">
@@ -1452,16 +1504,8 @@ From frontend design to blockchain integration, I handle projects with precision
   }
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-<script>
-  AOS.init({
-    duration: 1000,
-    once: true,
-  });
-</script>
 
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 
 <!-- Contact Section -->
 <section id="contact" class="py-20 bg-[#0f1112] text-gray-200 px-6 md:px-20"
@@ -1507,7 +1551,7 @@ From frontend design to blockchain integration, I handle projects with precision
           I’m available for freelance or full-time projects. Fill the form and I’ll get back to you as soon as possible.
         </p>
         <p class="mb-4">
-          Or reach me via this platforms below.
+          Or reach me on these platforms:
         </p>
 
         <!-- Social / Freelance Links -->
@@ -1515,14 +1559,12 @@ From frontend design to blockchain integration, I handle projects with precision
 
 
   <!-- LaborX -->
-  <a href="https://laborx.com/freelancers/users/id259173" target="_blank" class="transition">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTedLx_ANDxPSmCvhtNQlOl2UVGyIKA9We7HQ&s"
-         alt="LaborX Profile"
-         class="w-8 h-8">
-  </a>
+  <a href="https://laborx.com/freelancers/users/id259173" target="_blank" rel="noopener noreferrer"
+     class="text-[#cfe3ff] hover:text-[#b4d4ff] transition text-sm font-bold border border-[#cfe3ff] rounded-md px-2 py-1"
+     aria-label="LaborX profile">LaborX</a>
 
   <!-- GitHub -->
-  <a href="https://github.com" target="_blank"
+  <a href="https://github.com/amyrey231" target="_blank"
      class="text-[#cfe3ff] hover:text-[#b4d4ff] transition text-3xl"
      aria-label="GitHub">
     <i class="fab fa-github"></i>
@@ -1536,34 +1578,32 @@ From frontend design to blockchain integration, I handle projects with precision
   </a>
 
   <!-- X (Twitter) -->
-  <a href="https://www.x.com/Segzy_Code" target="_blank" class="transition">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/X_logo.jpg/1200px-X_logo.jpg"
-         alt="X Profile"
-         class="w-8 h-8">
+  <a href="https://www.x.com/Segzy_Code" target="_blank" rel="noopener noreferrer"
+     class="text-[#cfe3ff] hover:text-[#b4d4ff] transition text-3xl"
+     aria-label="X (Twitter)">
+    <i class="fa-brands fa-x-twitter"></i>
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/segzy" target="_blank" rel="noopener noreferrer"
+     class="text-[#cfe3ff] hover:text-[#b4d4ff] transition text-3xl"
+     aria-label="LinkedIn">
+    <i class="fab fa-linkedin"></i>
   </a>
 
 </div>
 
     </div>
+    </div>
 
     <!-- Footer -->
     <div class="mt-12 text-gray-500 text-sm text-center">
-      © 2025 Built by <span class="text-[#cfe3ff]">SegzyCode</span>.
+      © <span id="year"></span> Built by <span class="text-[#cfe3ff]">SegzyCode</span>.
     </div>
   </div>
 </section>
 
 
-  <!-- AOS JS -->
-<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-<script>
-  AOS.init({
-    duration: 1000,       // animation duration in ms
-    easing: 'ease-out',   // easing function
-    once: false,          // false = animate every time section enters viewport
-    mirror: true,         // animate on scroll up
-  });
-</script>
 
 
 <!-- Success Popup -->
@@ -1650,6 +1690,7 @@ document.getElementById("contact-form").addEventListener("submit", async (e) => 
     btnText.innerText = originalText;
     submitBtn.disabled = false;
   }
+
 });
 
 function closePopup() {
@@ -1657,246 +1698,6 @@ function closePopup() {
 }
 </script>
 
-
-<div id="segzyAI" style="position: relative; z-index: 2147483647;">
-
-  <div id="aiTeaser"
-    class="fixed bottom-24 right-6 bg-[#cfe3ff]/20 text-[#cfe3ff] px-4 py-2 rounded-xl
-            shadow-lg backdrop-blur-md border border-[#cfe3ff40] text-sm font-medium
-            opacity-0 pointer-events-none transition-all duration-500"
-    style="z-index: 2147483647;">
-    Chat with Segzy AI Today 👋
-  </div>
-
-  <button id="aiToggleBtn"
-    class="fixed bottom-20 right-6 bg-[#cfe3ff] text-black font-bold p-4 rounded-full shadow-xl
-            hover:scale-110 transition-all duration-300"
-    style="z-index: 2147483647;">
-    💬
-  </button>
-
-  <div id="aiWindow"
-    class="fixed bg-[#1a1d21]/80 backdrop-blur-xl border border-[#2c3237] rounded-3xl shadow-2xl p-5 hidden flex-col"
-    style="z-index: 2147483647;">
-    
-    <div class="flex items-center justify-between mb-4">
-      <h2 class="text-xl font-semibold text-[#cfe3ff]">Segzy AI Assistant</h2>
-      <button id="aiCloseBtn" class="text-gray-400 hover:text-white">✖</button>
-    </div>
-
-    <div id="aiMessages" class="flex-1 overflow-y-auto space-y-3 pr-1"></div>
-
-    <div class="flex flex-wrap gap-2 mb-3">
-        <button class="aiQuick bg-[#cfe3ff]/20 text-[#cfe3ff] px-3 py-1 rounded-lg text-xs">Are you available for work?</button>
-        <button class="aiQuick bg-[#cfe3ff]/20 text-[#cfe3ff] px-3 py-1 rounded-lg text-xs">What services do you offer?</button>
-        <button class="aiQuick bg-[#cfe3ff]/20 text-[#cfe3ff] px-3 py-1 rounded-lg text-xs">What are your pricing models?</button>
-        <button class="aiQuick bg-[#cfe3ff]/20 text-[#cfe3ff] px-3 py-1 rounded-lg text-xs">Tell me about your Web3 skills</button>
-        <button class="aiQuick bg-[#cfe3ff]/20 text-[#cfe3ff] px-3 py-1 rounded-lg text-xs">How quickly can you start?</button>
-    </div>
-
-    <div class="mt-2 flex gap-2">
-      <input id="aiInput"
-        class="w-full bg-[#0f1112] border border-[#2c3237] rounded-xl px-3 py-2 text-gray-200"
-        placeholder="Ask me anything..." />
-      <button id="aiSendBtn"
-        class="px-4 bg-[#cfe3ff] text-black rounded-xl font-semibold hover:bg-[#b4d4ff]">
-        ➤
-      </button>
-    </div>
-
-  </div>
-</div>
-
-<style>
-/* ===================== DESKTOP ===================== */
-#aiWindow {
-  width: 20rem;
-  height: 470px;
-  bottom: 5rem;
-  right: 1.5rem;
-  position: fixed;
-  z-index: 2147483647;
-  display: none; /* initially hidden */
-}
-
-#aiToggleBtn {
-  bottom: 1.5rem;
-  right: 1.5rem;
-  position: fixed;
-  z-index: 2147483647;
-}
-
-#aiTeaser {
-  bottom: 6.5rem;
-  right: 1.5rem;
-  position: fixed;
-  z-index: 2147483647;
-}
-
-/* Scrollbar styling */
-#aiMessages::-webkit-scrollbar { width: 6px; }
-#aiMessages::-webkit-scrollbar-thumb { background: #cfe3ff50; border-radius: 10px; }
-
-/* ===================== MOBILE FIX ===================== */
-@media (max-width: 640px) {
-  #aiWindow {
-    width: 90% !important;
-    height: 80vh !important;
-    left: 50% !important;
-    right: auto !important;
-    bottom: 1rem !important;
-    transform: translateX(-50%) !important;
-    position: fixed !important;
-    z-index: 9999 !important;
-  }
-
-  /* Ensures button and teaser are visible and correctly spaced */
-  #aiToggleBtn {
-    bottom: 1.5rem !important; 
-    right: 1.5rem !important; 
-    transform: none !important;
-    position: fixed !important;
-    z-index: 9999 !important;
-  }
-
-  #aiTeaser {
-    bottom: 6.5rem !important; 
-    right: 1.5rem !important;
-    transform: none !important;
-    position: fixed !important;
-    z-index: 9999 !important;
-  }
-}
-
-</style>
-
-
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-
-  const toggleBtn = document.querySelector("#aiToggleBtn");
-  const chatWindow = document.querySelector("#aiWindow");
-  const closeBtn = document.querySelector("#aiCloseBtn");
-  const sendBtn = document.querySelector("#aiSendBtn");
-  const input = document.querySelector("#aiInput");
-  const messages = document.querySelector("#aiMessages");
-  const teaser = document.querySelector("#aiTeaser");
-  const quickBtns = document.querySelectorAll(".aiQuick");
-
-  /* -------- CORE CHAT FUNCTIONS -------- */
-  function closeChatWindow() {
-      const isMobile = window.innerWidth <= 640;
-      gsap.to(chatWindow, {
-          opacity: 0,
-          y: isMobile ? 0 : 50,
-          duration: 0.25,
-          onComplete: () => {
-              chatWindow.style.display = "none";
-              chatWindow.style.opacity = "1"; 
-              if (isMobile) chatWindow.style.transform = "translateX(-50%)"; 
-          }
-      });
-  }
-
-  toggleBtn.addEventListener("click", () => {
-      const isMobile = window.innerWidth <= 640;
-      if (chatWindow.style.display === "flex") {
-          closeChatWindow();
-      } else {
-          chatWindow.style.display = "flex";
-          gsap.from(chatWindow, { opacity: 0, y: isMobile ? 0 : 50, duration: 0.35 });
-          messages.scrollTop = messages.scrollHeight;
-      }
-  });
-
-  closeBtn.addEventListener("click", closeChatWindow);
-
-  function addMessage(text, sender = "user") {
-    const bubble = document.createElement("div");
-    bubble.className = sender === "user"
-        ? "bg-[#cfe3ff] text-black p-3 rounded-xl self-end max-w-[80%]"
-        : "bg-[#2c3237] text-gray-200 p-3 rounded-xl max-w-[80%]";
-    bubble.innerHTML = text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>');
-    messages.appendChild(bubble);
-    messages.scrollTop = messages.scrollHeight;
-  }
-
-  function hideQuickMessages() {
-    const quickMessageContainer = document.querySelector("#aiWindow .flex-wrap");
-    if (quickMessageContainer && quickMessageContainer.style.display !== 'none') {
-        gsap.to(quickMessageContainer, {
-            opacity: 0, height: 0, marginBottom: 0, duration: 0.3,
-            onComplete: () => quickMessageContainer.style.display = 'none'
-        });
-    }
-  }
-
-  /* -------- SEND MESSAGE TO REAL AI -------- */
-  async function handleSend() {
-    const text = input.value.trim();
-    if (!text) return;
-
-    addMessage(text, "user");
-    input.value = "";
-    hideQuickMessages();
-
-    const typingBubble = document.createElement("div");
-    typingBubble.className = "bg-[#2c3237] text-[#cfe3ff] p-3 rounded-xl max-w-[80%] italic animate-pulse text-sm";
-    typingBubble.textContent = "Segzy AI is thinking...";
-    messages.appendChild(typingBubble);
-    messages.scrollTop = messages.scrollHeight;
-
-    try {
-      const response = await fetch('/api/chat', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message: text })
-      });
-
-      if (!response.ok) throw new Error("API Error");
-
-      const data = await response.json();
-      
-      typingBubble.remove();
-      addMessage(data.reply, "ai");
-
-    } catch (error) {
-      typingBubble.remove();
-      addMessage("I'm having trouble connecting to my neural network right now. Please use the contact form to reach Johnson directly!", "ai");
-    }
-  }
-
-  sendBtn.addEventListener("click", handleSend);
-  input.addEventListener("keypress", (e) => {
-    if (e.key === "Enter") handleSend();
-  });
-
-  quickBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const q = btn.innerText;
-      input.value = q;
-      handleSend(); 
-    });
-  });
-
-  /* -------- TEASER -------- */
-  function showTeaser() {
-    if (chatWindow.style.display !== "flex") {
-        teaser.style.pointerEvents = "auto";
-        teaser.classList.add("opacity-100");
-        teaser.classList.remove("opacity-0");
-        setTimeout(() => {
-          teaser.classList.add("opacity-0");
-          teaser.classList.remove("opacity-100");
-        }, 4000);
-    }
-  }
-
-  setTimeout(showTeaser, 2000);    
-  setInterval(showTeaser, 30000);
-
-}); 
-</script>
 
 <script>
   // Custom Cursor Logic
@@ -1924,8 +1725,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+<!-- AOS: loaded and started once, at the very end -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000, easing: 'ease-out', once: true });
+</script>
 </body>
 </html>
-
-
-
